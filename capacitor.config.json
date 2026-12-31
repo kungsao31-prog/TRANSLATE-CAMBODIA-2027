@@ -1,0 +1,9 @@
+
+{
+  "appId": "com.translatecambodia2027.app",
+  "appName": "TRANSLATE CAMBODIA 2027",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
