@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite'
+import { defineconfig } from 'vite'
 import react from '@vitejs/plugin-react' // ឬ vue / vanilla
 
 export default defineConfig({
